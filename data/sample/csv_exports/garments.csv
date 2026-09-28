@@ -1,0 +1,13 @@
+garment_id,style_id,order_id,production_lot,color,size,fabric_type,fabric_gsm,line_id,sewing_machine_id,shift,inspection_date,is_reference_shirt,final_human_decision,notes
+"G001","SHT-01","ORD-SHT-01","LOT-01","Navy","M","Cotton poplin","135","LINE-1","SEW-1","B","2026-09-24","1","Accept","Clean accepted reference shirt"
+"G002","SHT-01","ORD-SHT-01","LOT-01","Navy","M","Cotton poplin","135","LINE-2","SEW-2","A","2026-09-24","0","Accept","Clean accepted production shirt"
+"G003","SHT-01","ORD-SHT-01","LOT-01","Navy","L","Cotton poplin","135","LINE-1","SEW-3","B","2026-09-24","0","Rework","Oil mark at left chest"
+"G004","SHT-01","ORD-SHT-01","LOT-01","Navy","M","Cotton poplin","135","LINE-2","SEW-1","A","2026-09-24","0","Reject","Hole near front hem"
+"G005","SHT-01","ORD-SHT-01","LOT-01","White","M","Cotton poplin","135","LINE-1","SEW-2","B","2026-09-24","0","Rework","Puckering along placket"
+"G006","SHT-01","ORD-SHT-01","LOT-01","White","L","Cotton poplin","135","LINE-2","SEW-3","A","2026-09-24","0","Rework","Right sleeve exceeds tolerance"
+"G007","SHT-02","ORD-SHT-02","LOT-02","Black","M","Cotton poplin","135","LINE-1","SEW-1","B","2026-09-24","0","Rework","Surface and structural defects"
+"G008","SHT-02","ORD-SHT-02","LOT-02","Black","L","Cotton poplin","135","LINE-2","SEW-2","A","2026-09-24","0","Reject","Multiple surface defects plus uneven hem"
+"G009","SHT-02","ORD-SHT-02","LOT-02","Sky Blue","M","Cotton poplin","135","LINE-1","SEW-3","B","2026-09-24","0","Accept","Clean accepted production shirt"
+"G010","SHT-02","ORD-SHT-02","LOT-02","Sky Blue","L","Cotton poplin","135","LINE-2","SEW-1","A","2026-09-24","0","Rework","Small surface defect and collar asymmetry"
+"G011","SHT-01","ORD-SHT-01","LOT-02","Navy","M","Cotton poplin","135","LINE-1","SEW-2","B","2026-09-24","0","Accept","Clean accepted production shirt"
+"G012","SHT-02","ORD-SHT-02","LOT-02","Black","M","Cotton poplin","135","LINE-2","SEW-3","A","2026-09-24","0","Rework","Loose thread at cuff"

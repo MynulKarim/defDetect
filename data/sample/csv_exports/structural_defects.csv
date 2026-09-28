@@ -1,0 +1,5 @@
+structural_defect_id,garment_id,defect_class,severity,evidence
+"SD-G006","G006","uneven_sleeve","major","Right sleeve is 20 mm longer than style reference."
+"SD-G007","G007","crooked_placket","major","Placket lateral deviation is 25 mm."
+"SD-G008","G008","uneven_hem","critical","Right hem is 28 mm lower than left."
+"SD-G010","G010","crooked_collar","major","Collar-tip height difference is 13 mm."

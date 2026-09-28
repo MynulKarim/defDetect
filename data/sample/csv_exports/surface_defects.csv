@@ -1,0 +1,9 @@
+defect_id,garment_id,image_id,defect_class,region,x_min,y_min,x_max,y_max,mask_path,area_mm2,severity,visibility,annotator_id,reviewer_id
+"D-G003-front-oil_mark-1","G003","G003_front","oil_mark","left_chest","320","330","374","368",,"650","major","clear","ANN-01","REV-01"
+"D-G004-front-hole-2","G004","G004_front","hole","front_hem","460","630","500","670",,"113","critical","clear","ANN-01","REV-01"
+"D-G005-front-puckering-3","G005","G005_front","puckering","placket","390","330","410","450",,"310","major","clear","ANN-01","REV-01"
+"D-G007-front-stain-4","G007","G007_front","stain","right_chest","455","360","505","398",,"540","major","clear","ANN-01","REV-01"
+"D-G008-front-oil_mark-5","G008","G008_front","oil_mark","left_chest","320","330","374","368",,"650","major","clear","ANN-01","REV-01"
+"D-G008-front-hole-6","G008","G008_front","hole","front_hem","460","630","500","670",,"113","critical","clear","ANN-01","REV-01"
+"D-G010-front-needle_mark-7","G010","G010_front","needle_mark","left_body","340","410","362","432",,"35","major","clear","ANN-01","REV-01"
+"D-G012-front-loose_thread-8","G012","G012_front","loose_thread","left_cuff","180","495","215","565",,"55","major","clear","ANN-01","REV-01"

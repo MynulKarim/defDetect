@@ -1,0 +1,13 @@
+garment_id,surface_severity,structural_severity,overall_severity,decision,rationale,inspector_id,adjudicated_by
+"G001","none","none","none","Accept","Clean accepted reference shirt","QC-01","QC-LEAD"
+"G002","none","none","none","Accept","Clean accepted production shirt","QC-01","QC-LEAD"
+"G003","major","none","major","Rework","Oil mark at left chest","QC-01","QC-LEAD"
+"G004","critical","none","critical","Reject","Hole near front hem","QC-01","QC-LEAD"
+"G005","major","none","major","Rework","Puckering along placket","QC-01","QC-LEAD"
+"G006","none","major","major","Rework","Right sleeve exceeds tolerance","QC-01","QC-LEAD"
+"G007","major","major","major","Rework","Surface and structural defects","QC-01","QC-LEAD"
+"G008","critical","critical","critical","Reject","Multiple surface defects plus uneven hem","QC-01","QC-LEAD"
+"G009","none","none","none","Accept","Clean accepted production shirt","QC-01","QC-LEAD"
+"G010","major","major","major","Rework","Small surface defect and collar asymmetry","QC-01","QC-LEAD"
+"G011","none","none","none","Accept","Clean accepted production shirt","QC-01","QC-LEAD"
+"G012","major","none","major","Rework","Loose thread at cuff","QC-01","QC-LEAD"

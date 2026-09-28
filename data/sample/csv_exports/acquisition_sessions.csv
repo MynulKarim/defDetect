@@ -1,0 +1,2 @@
+session_id,camera_id,lens_mm,camera_distance_mm,lighting_setup,colour_temperature_k,background,calibration_id,calibration_error_mm
+"SES-2026-09-24-A","CAM-01","35","1800","Diffuse LED D65 panel pair","6500","Matte neutral-grey board","CAL-2026-09-24-A","0.7"

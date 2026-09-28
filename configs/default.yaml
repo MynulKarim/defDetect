@@ -1,0 +1,44 @@
+project:
+  name: shirt-inspection-yolo26
+  seed: 42
+  output_dir: runs
+
+data:
+  # Swap this directory for a real dataset later. The expected SQLite tables
+  # are documented in README.md.
+  database_path: ../data/sample/shirt_inspection_sample.sqlite
+  image_root: ../data/sample
+  processed_dir: data/processed
+  views: [front, back]
+  split:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+
+surface_model:
+  # Use yolo26m.pt for a real dataset and a suitable GPU. The nano model makes
+  # the sample/Colab smoke test less demanding.
+  weights: yolo26n.pt
+  image_size: 1024
+  epochs: 50
+  batch: 8
+  patience: 15
+  device: auto
+  classes:
+    - hole
+    - oil_mark
+    - stain
+    - puckering
+    - needle_mark
+    - loose_thread
+
+geometry:
+  default_z_threshold: 2.0
+  default_tolerance_multiplier: 1.0
+  sleeve_asymmetry_tolerance_mm: 10.0
+
+decision:
+  critical_surface_classes: [hole]
+  rework_surface_severity: major
+  confidence_threshold: 0.25
+
