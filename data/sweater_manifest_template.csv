@@ -1,0 +1,3 @@
+image_id,garment_id,view,file_path,rotation_degrees,has_visible_defect,notes
+SW0001_front,SW0001,front,D:/sweater_photos/SW0001_front.jpg,0,,manual quality review required
+SW0001_back,SW0001,back,D:/sweater_photos/SW0001_back.jpg,0,,manual quality review required

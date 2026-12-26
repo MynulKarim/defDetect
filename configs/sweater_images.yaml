@@ -1,0 +1,25 @@
+project:
+  name: sweater-photo-inspection
+  seed: 42
+  output_dir: runs
+
+sweater_preprocessing:
+  # Create this CSV from the supplied template. Do not move or overwrite the
+  # original photographs; file_path points to their read-only source location.
+  manifest_path: ../data/sweater_manifest.csv
+  output_dir: ../data/sweater_processed
+  output_size: 1024
+  padding_fraction: 0.06
+  background_border_fraction: 0.05
+  minimum_foreground_area_fraction: 0.08
+  # "auto" is a quality flag, not a claim that orientation is perfect.
+  orientation_policy: manual_rotation_column
+
+cross_validation:
+  manifest_path: ../data/sweater_manifest.csv
+  output_dir: ../data/sweater_folds
+  folds: 5
+  seed: 42
+  # Optional manifest column. If populated with 0/1, stratified grouped folds
+  # are attempted. Front/back images of one garment always remain together.
+  stratify_column: has_visible_defect

@@ -8,7 +8,7 @@ data:
   # are documented in README.md.
   database_path: ../data/sample/shirt_inspection_sample.sqlite
   image_root: ../data/sample
-  processed_dir: data/processed
+  processed_dir: ../data/processed
   views: [front, back]
   split:
     train: 0.70
@@ -24,6 +24,8 @@ surface_model:
   batch: 8
   patience: 15
   device: auto
+  workers: 4
+  amp: true
   classes:
     - hole
     - oil_mark

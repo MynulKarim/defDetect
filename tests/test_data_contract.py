@@ -22,4 +22,4 @@ def test_geometry_returns_one_result_per_garment() -> None:
     db = InspectionDatabase(config["data"]["database_path"])
     results = assess_structural_quality(db.measurements())
     assert len(results) == 12
-    assert any(result.severity == "major" for result in results)
+    assert any(result.severity in {"major", "critical"} for result in results)

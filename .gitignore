@@ -10,4 +10,11 @@ outputs/
 *.onnx
 *.engine
 *.egg-info/
+.matplotlib/
+Ultralytics/
+yolo26n.pt
+configs/data/
+data/processed_smoke/
+data/sweater_processed/
+data/sweater_folds/
 

@@ -71,6 +71,34 @@ Open `notebooks/colab_quickstart.ipynb` in Colab. Set `REPOSITORY_URL` in the fi
 5. Create train/validation/test splits at the garment level. Never split front/back images of a garment across folds.
 6. Build style/size reference profiles only from accepted garments in the training split.
 
+## Existing sweater photographs
+
+The reviewed image inventory is available in `data/sweater_inventory/inventory.csv`, with all 205 source photos in its `images/` folder. Paths are relative to the repository root. Pair IDs and front/back labels are **provisional**; confirm the matches before splitting or training. Images without a proposed match retain their image IDs. Some pictures contain defect text or show trousers, as noted in the inventory; review their suitability before use. This inventory is a review artifact, not a ready-to-train manifest.
+
+For legacy sweater photographs that cannot be retaken, use the dedicated non-destructive workflow. It removes background variation for model input, retains originals, records image-quality flags, and produces **unitless silhouette features**. It does not fabricate flatness, remove defects, or claim millimetre measurements.
+
+1. Copy `data/sweater_manifest_template.csv` to `data/sweater_manifest.csv`.
+2. Add one front/back row per physical sweater. The two rows must share the same `garment_id`.
+3. Set `file_path` to each original JPEG and specify a manual `rotation_degrees` value where needed.
+4. Review all `manual_review` and `exclude` records in the generated quality CSV before annotation.
+
+```bash
+python -m shirt_inspection.sweater_preprocessing --config configs/sweater_images.yaml
+python -m shirt_inspection.sweater_cross_validation --config configs/sweater_images.yaml
+```
+
+The workflow writes, without changing the originals:
+
+```text
+data/sweater_processed/images/             standardised crop-and-pad images
+data/sweater_processed/masks/              estimated garment masks
+data/sweater_processed/image_quality.csv   quality flags for manual review
+data/sweater_processed/normalized_geometry.csv
+data/sweater_folds/fold_assignments.csv    leakage-safe grouped folds
+```
+
+For these photos, report ratios and silhouette asymmetry only—not sleeve lengths or hem variation in millimetres. Restrict defect labels to defects that annotators can reliably see at the original resolution.
+
 ## Recommended real-data configuration
 
 For a real GPU-backed collection, change `surface_model.weights` to `yolo26m.pt`, use `image_size: 1280` or higher for small defects, and compare whole-image inference with overlapping tiles. Retain YOLOv8 and YOLO11 as baselines for the thesis.
